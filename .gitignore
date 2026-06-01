@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+
+# Local runtime artifacts
+logs/
+output/
+tmp/
+*.log
+
+# Python / Node caches from local testing
+__pycache__/
+*.py[cod]
+node_modules/
+
+# OS/editor
+.vscode/
+.idea/
